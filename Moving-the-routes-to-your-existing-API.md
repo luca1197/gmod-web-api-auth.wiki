@@ -1,0 +1,3 @@
+The API routes of this project are doing nothing special - They are just generating & validating a JWT from a very basic object. Because of that, you can easily add them to your own API so that you do not have to run multiple API services.
+
+All routes are in the `routes/` directory. Each route exports an object with a `preValidation` function and a `handler` function. Both of these work just like they do in a normal Fastify route, so see the [Fastify Routes documentation](https://www.fastify.io/docs/latest/Reference/Routes/) for further information. If you are already familiar with Fastify, you can easily copy the functions to your own API routes, but **remember to include the imports**.
