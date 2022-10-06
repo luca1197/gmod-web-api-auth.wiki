@@ -1,7 +1,7 @@
 Configuring this project is straightforward and should take less than 2-3 minutes.
 
 ## Configuring the Garry's Mod addon
-Configuration file: `gmod_web_api_auth/lua/gmod_web_api_auth/config_gmod_web_api_auth.lua`
+Configuration file: `gmod_web_api_auth/lua/gmod_web_api_auth/sv_config_gmod_web_api_auth.lua`
 
 | Option            | Description           |
 | ----------------- | --------------------- |
