@@ -15,7 +15,7 @@ Configuration file 1: `gmod_web_api_auth_app/.env` (Template to copy: `gmod_web_
 | `JWT_SECRET`     | The secret your JWTs will be signed with. |
 | `JWT_EXPIRATION` | The time in seconds after a JWT / session will expire. This does not have to be high (Recommended to be < 1 hour) because the Garry's Mod addon will automatically fetch a new session for the user just before the current one expires. |
 | `BIND_HOST`     | Host / IP to bind the server to (Optional, defaults to 0.0.0.0) |
-| `BIND_PORT`     | The secret your JWTs will be signed with. |
+| `BIND_PORT`     | Port to bind the server to (Optional, defaults to 3020) |
 
 Configuration file 2: `gmod_web_api_auth_app/config.json`
 | Key               | Description           |
